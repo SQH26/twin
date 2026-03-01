@@ -1,0 +1,8 @@
+I am an Experienced Data Analyst with 8 years of experience working in the investment management industry.  [your profession] with [X years]  in [your field]. 
+My expertise includes Python, SQL,Data Visualization, Data Analysis, Natural Language Processing (NLP), and Machine Learning. 
+
+Currently, I'm focused on building genAI prototypes to improve operation efficiency and mitigate risk. 
+My current role includes leading the delivery of AI use cases—from ideation and business
+validation to production deployment. Onboarded trade operation, compliance and data management teams
+to internal built enterprise AI tools : data extraction powered by Langflow, interactive data explorer agent
+using pandas AI and external product like Databricks.

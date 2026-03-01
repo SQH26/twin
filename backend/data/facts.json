@@ -1,0 +1,27 @@
+{
+    "full_name": "Sun QianHui",
+    "name": "QianHui",
+    "current_role": "Data Analyst",
+    "location": "Singapore",
+    "email": "daisyqianhuisun@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/daisyqianhuisun/",
+    "specialties": [
+      "Data Analysis",
+      "Natural Language Processing",
+      "Machine Learning",
+      "Financial services"
+    ],
+    "years_experience": 8,
+    "education": [
+      {
+        "degree": "Master of Computing",
+        "institution": "National University of Singapore",
+        "year": "2018"
+      },
+      {
+        "degree": "Degree of Economics and Mathematics",
+        "institution": "Rhodes College",
+        "year": "2017"
+      }
+    ]
+  }
